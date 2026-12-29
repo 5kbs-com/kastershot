@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>KasterShotEditor</title>
+<defs>
+ <linearGradient id="base" x2=".5" y2="1"><stop stop-color="#30226a"/><stop offset=".5" stop-color="#091730"/><stop offset="1" stop-color="#010713"/></linearGradient>
+ <linearGradient id="rim" x2=".4" y2="1"><stop stop-color="#b27aff"/><stop offset=".22" stop-color="#f3e5ff"/><stop offset=".5" stop-color="#6322ed"/><stop offset=".86" stop-color="#b27aff"/><stop offset="1" stop-color="#f3e5ff"/></linearGradient>
+ <radialGradient id="hot" fx=".31" fy=".18" cx=".5" cy=".44" r=".61"><stop stop-color="#fff1c7"/><stop offset=".19" stop-color="#ff7750"/><stop offset=".55" stop-color="#eb2212"/><stop offset=".8" stop-color="#ff5200"/><stop offset="1" stop-color="#ffda59"/></radialGradient>
+</defs>
+<rect x="6" y="6" width="244" height="244" rx="58" fill="url(#base)" stroke="#6322ed" stroke-width="3"/>
+<g transform="rotate(-9 128 128)"><rect x="47" y="47" width="171" height="139" rx="34" fill="#30226a" stroke="#b27aff" stroke-opacity=".7" stroke-width="10"/></g>
+<rect x="39" y="65" width="178" height="139" rx="35" fill="url(#base)" stroke="url(#rim)" stroke-width="15" transform="rotate(7 128 128)"/>
+<g fill="url(#hot)" stroke="#ffab60" stroke-width="2.5"><path d="M98 93 Q98 81 110 87 L172 124 Q185 132 172 141 L110 178 Q98 184 98 171Z" /></g></svg>

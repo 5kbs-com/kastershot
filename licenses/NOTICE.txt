@@ -1,0 +1,38 @@
+KasterShot 1.2.0 · Windows x64
+Copyright (c) 2026 5KBS. Developed by Tada Bami.
+KasterShot is free of charge and closed source. See LICENSE.txt for the
+5KBS Application License. The same terms cover KasterShot Video Editor.
+
+Third-party notices
+
+The native capture application and the timeline application are separate executables.
+The timeline code was adapted from the local KastorVid project in this workspace.
+
+Dear ImGui, docking branch
+Revision 4e02e84cbb85d48881388e7090c2dfa1708c02a1
+https://github.com/ocornut/imgui
+The curve editor in KasterShotEditor uses this component. See licenses/ImGui-MIT.txt.
+
+JSON for Modern C++ 3.12.0
+https://github.com/nlohmann/json
+See licenses/json-MIT.txt.
+
+FFmpeg and FFprobe are optional external command-line applications. No FFmpeg
+executables, DLLs, libraries or source files are included in this portable archive.
+KasterShot can launch user-selected tools as separate processes to process local
+media through files and pipes. The optional get-media.ps1 downloads the Gyan
+9.0.2 essentials build separately. This build is GPL-licensed. See licenses/FFmpeg-GPL-3.0.txt. Retain the license,
+build details, corresponding source and any other required notices if redistributing
+that software. Review obligations for your actual build and distribution.
+https://www.gyan.dev/ffmpeg/builds/
+https://ffmpeg.org/legal.html
+https://github.com/FFmpeg/FFmpeg/commit/946fcce07b
+
+The optional local review server requires Node.js installed separately.
+Microsoft Windows, Office, PowerPoint, Word, Excel and Outlook are third-party
+product names. Office desktop integrations require suitable applications already
+installed and configured. KasterShot does not include those applications.
+
+
+Optional external tool for Apple USB capture
+KasterShot can start a separate go-ios v1.3.2 ios.exe selected by the user for USB enumeration and individual screenshots. See licenses/go-ios-MIT.txt. No go-ios binaries, libraries, drivers or setup tools are included. Upstream documentation, license and operating requirements are available at https://github.com/danielpaulus/go-ios/tree/v1.3.2 .
